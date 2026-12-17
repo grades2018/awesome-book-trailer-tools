@@ -36,6 +36,7 @@ Generate mood shots, settings, and character moments to cut into a trailer.
 - [invideo](https://invideo.io/) - AI video generator and editor with access to several video models, plus stock media.
 - [Kling AI](https://klingai.com/) - Text to video and image to video generator for short cinematic clips.
 - [Luma Dream Machine](https://lumalabs.ai/dream-machine) - AI video generator for realistic motion from text or images.
+- [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation platform for text-to-video, image-to-video, and lip-sync promo clips.
 - [Pika](https://pika.art/) - Playful AI video generator and effects for short social clips.
 
 ## Template Video Makers
