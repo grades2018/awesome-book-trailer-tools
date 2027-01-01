@@ -86,6 +86,7 @@ Always check the license terms for commercial and social use.
 - ⭐ [Shotcut](https://shotcut.org/) - Free, open-source, cross-platform video editor.
 - [DaVinci Resolve](https://www.davinciresolve.com/) - Professional editing and color grading, with a capable free version.
 - [Kdenlive](https://kdenlive.org/) - Free, open-source video editor from KDE.
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Open-source CLI and MCP toolkit for cutting supplied trailer footage, adding captions and rendering MP4 with a coding agent.
 
 ## Guides
 
