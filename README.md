@@ -31,6 +31,7 @@ Tools that start from the book itself (manuscript, blurb, or cover) rather than 
 Generate mood shots, settings, and character moments to cut into a trailer.
 
 - ⭐ [Runway](https://runwayml.com/) - AI video generation and editing suite (text to video, image to video, and editing tools).
+- [GenPlenty](https://genplenty.com/) - Animates a still illustration with a motion prompt to create a short establishing shot for a book trailer.
 - [Google Veo](https://deepmind.google/models/veo/) - Google's video generation model for cinematic clips from text or image prompts.
 - [Hailuo AI](https://hailuoai.video/) - Text to video and image to video generator from MiniMax.
 - [invideo](https://invideo.io/) - AI video generator and editor with access to several video models, plus stock media.
